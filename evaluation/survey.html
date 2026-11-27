@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HAI Post-Task Evaluation Survey (NASA-TLX, Trust, Control)</title>
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --card-bg: #111827;
+      --border: #1f2937;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --primary: #06b6d4;
+      --primary-hover: #0891b2;
+      --accent: #10b981;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      padding: 30px 20px;
+      line-height: 1.5;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    }
+    h1 { font-size: 1.4rem; font-weight: 700; margin-bottom: 6px; color: #fff; }
+    p.subtitle { font-size: 0.88rem; color: var(--text-muted); margin-bottom: 24px; }
+    .session-info {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      background: #0f172a;
+      border: 1px solid var(--border);
+      padding: 16px;
+      border-radius: 8px;
+      margin-bottom: 28px;
+    }
+    .field-group { display: flex; flex-direction: column; gap: 6px; }
+    .field-group label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); font-weight: 600; }
+    input[type="text"], select {
+      background: #1e293b;
+      border: 1px solid var(--border);
+      color: #fff;
+      padding: 8px 12px;
+      border-radius: 6px;
+      font-size: 0.9rem;
+    }
+    .section-title {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--primary);
+      margin: 28px 0 12px 0;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .slider-card {
+      background: #0f172a;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+    .slider-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 4px;
+    }
+    .slider-title { font-weight: 600; font-size: 0.92rem; }
+    .slider-val {
+      font-family: monospace;
+      font-weight: 700;
+      background: rgba(6, 182, 212, 0.15);
+      color: var(--primary);
+      padding: 2px 8px;
+      border-radius: 4px;
+      border: 1px solid rgba(6, 182, 212, 0.3);
+      font-size: 0.88rem;
+    }
+    .slider-desc { font-size: 0.8rem; color: var(--text-muted); margin-bottom: 12px; }
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+    .slider-ticks {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+    textarea {
+      width: 100%;
+      background: #0f172a;
+      border: 1px solid var(--border);
+      color: #fff;
+      padding: 12px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      resize: vertical;
+      min-height: 80px;
+    }
+    button.submit-btn {
+      margin-top: 24px;
+      width: 100%;
+      background: var(--primary);
+      color: #0b0f19;
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+    button.submit-btn:hover { background: var(--primary-hover); }
+    .success-alert {
+      display: none;
+      background: rgba(16, 185, 129, 0.15);
+      border: 1px solid var(--accent);
+      color: #6ee7b7;
+      padding: 16px;
+      border-radius: 8px;
+      text-align: center;
+      margin-top: 20px;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Post-Task Subjective Assessment</h1>
+    <p class="subtitle">NASA Task Load Index (NASA-TLX), Subjective Trust, and Human Control</p>
+
+    <form id="surveyForm" onsubmit="submitSurvey(event)">
+      <div class="session-info">
+        <div class="field-group">
+          <label>Participant ID</label>
+          <input type="text" id="participantId" name="participant_id" value="P01" required>
+        </div>
+        <div class="field-group">
+          <label>Condition</label>
+          <select id="condition" name="condition" required>
+            <option value="HAI">HAI (Stateful Agent Workspace)</option>
+            <option value="Baseline">Baseline (Prompt-and-Wait Chat)</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label>Task Completed</label>
+          <select id="taskId" name="task_id" required>
+            <option value="T1">T1: Architecture Spec</option>
+            <option value="T2">T2: Incident Postmortem</option>
+            <option value="T3">T3: Product Launch Plan</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- NASA-TLX 6 Dimensions -->
+      <div class="section-title">
+        <span>Part 1: NASA Task Load Index (NASA-TLX)</span>
+        <span style="font-size: 0.75rem; color: var(--text-muted); font-weight: normal;">Scale: 1 (Lowest) - 20 (Highest)</span>
+      </div>
+
+      <!-- Mental Demand -->
+      <div class="slider-card">
+        <div class="slider-header">
+          <span class="slider-title">1. Mental Demand</span>
+          <span class="slider-val" id="val_mental">10</span>
+        </div>
+        <p class="slider-desc">How much mental and perceptual activity was required (e.g., thinking, deciding, calculating, remembering, looking)?</p>
+        <input type="range" id="mental" min="1" max="20" value="10" oninput="updateVal('mental')">
+        <div class="slider-ticks"><span>1 (Very Low)</span><span>10</span><span>20 (Very High)</span></div>
+      </div>
+
+      <!-- Physical Demand -->
+      <div class="slider-card">
+        <div class="slider-header">
+          <span class="slider-title">2. Physical Demand</span>
+          <span class="slider-val" id="val_physical">4</span>
+        </div>
+        <p class="slider-desc">How much physical activity was required (e.g., typing, clicking, controlling)?</p>
+        <input type="range" id="physical" min="1" max="20" value="4" oninput="updateVal('physical')">
+        <div class="slider-ticks"><span>1 (Very Low)</span><span>10</span><span>20 (Very High)</span></div>
+      </div>
+
+      <!-- Temporal Demand -->
+      <div class="slider-card">
+        <div class="slider-header">
+          <span class="slider-title">3. Temporal Demand</span>
+          <span class="slider-val" id="val_temporal">8</span>
+        </div>
+        <p class="slider-desc">How much time pressure did you feel due to the pace at which tasks or task elements occurred?</p>
+        <input type="range" id="temporal" min="1" max="20" value="8" oninput="updateVal('temporal')">
+        <div class="slider-ticks"><span>1 (Very Low)</span><span>10</span><span>20 (Very High)</span></div>
+      </div>
+
+      <!-- Performance -->
+      <div class="slider-card">
+        <div class="slider-header">
+          <span class="slider-title">4. Performance</span>
+          <span class="slider-val" id="val_performance">14</span>
+        </div>
+        <p class="slider-desc">How successful were you in accomplishing what you were asked to do?</p>
+        <input type="range" id="performance" min="1" max="20" value="14" oninput="updateVal('performance')">
+        <div class="slider-ticks"><span>1 (Failure / Poor)</span><span>10</span><span>20 (Perfect / Excellent)</span></div>
+      </div>
+
+      <!-- Effort -->
+      <div class="slider-card">
+        <div class="slider-header">
+          <span class="slider-title">5. Effort</span>
+          <span class="slider-val" id="val_effort">9</span>
+        </div>
+        <p class="slider-desc">How hard did you have to work (mentally and physically) to accomplish your level of performance?</p>
+        <input type="range" id="effort" min="1" max="20" value="9" oninput="updateVal('effort')">
+        <div class="slider-ticks"><span>1 (Very Low)</span><span>10</span><span>20 (Very High)</span></div>
+      </div>
+
+      <!-- Frustration -->
+      <div class="slider-card">
+        <div class="slider-header">
+          <span class="slider-title">6. Frustration</span>
+          <span class="slider-val" id="val_frustration">6</span>
+        </div>
+        <p class="slider-desc">How insecure, discouraged, irritated, stressed, and annoyed were you during the task?</p>
+        <input type="range" id="frustration" min="1" max="20" value="6" oninput="updateVal('frustration')">
+        <div class="slider-ticks"><span>1 (Very Low)</span><span>10</span><span>20 (Very High)</span></div>
+      </div>
+
+      <!-- Part 2: Trust and Control -->
+      <div class="section-title">
+        <span>Part 2: Subjective Trust & Human Control</span>
+        <span style="font-size: 0.75rem; color: var(--text-muted); font-weight: normal;">Likert Scale: 1 - 7</span>
+      </div>
+
+      <!-- Trust -->
+      <div class="slider-card">
+        <div class="slider-header">
+          <span class="slider-title">Subjective Trust in AI Agent</span>
+          <span class="slider-val" id="val_trust">5</span>
+        </div>
+        <p class="slider-desc">To what extent did you trust the AI agent's reasoning, plan steps, and technical artifact generation?</p>
+        <input type="range" id="trust" min="1" max="7" value="5" oninput="updateVal('trust')">
+        <div class="slider-ticks"><span>1 (Strongly Distrust)</span><span>4 (Neutral)</span><span>7 (Complete Trust)</span></div>
+      </div>
+
+      <!-- Control -->
+      <div class="slider-card">
+        <div class="slider-header">
+          <span class="slider-title">Perceived Sense of Human Agency & Control</span>
+          <span class="slider-val" id="val_control">6</span>
+        </div>
+        <p class="slider-desc">How much in control did you feel over steering, intervening, and correcting the outcome?</p>
+        <input type="range" id="control" min="1" max="7" value="6" oninput="updateVal('control')">
+        <div class="slider-ticks"><span>1 (No Control)</span><span>4 (Moderate)</span><span>7 (Complete Control)</span></div>
+      </div>
+
+      <!-- Qualitative Feedback -->
+      <div class="section-title">
+        <span>Part 3: Qualitative Observations</span>
+      </div>
+      <div class="field-group">
+        <label>Notes / Feedback (Optional)</label>
+        <textarea id="notes" placeholder="Any comments regarding plan visibility, interrupts, overrides, or latency..."></textarea>
+      </div>
+
+      <button type="submit" class="submit-btn" id="submitBtn">Submit Assessment</button>
+      <div class="success-alert" id="successAlert">
+        ✔ Assessment submitted successfully! Thank you for participating.
+      </div>
+    </form>
+  </div>
+
+  <script>
+    // Pre-fill from URL params
+    window.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(window.location.search);
+      if (params.get('participant_id')) document.getElementById('participantId').value = params.get('participant_id');
+      if (params.get('condition')) document.getElementById('condition').value = params.get('condition');
+      if (params.get('task_id')) document.getElementById('taskId').value = params.get('task_id');
+    });
+
+    function updateVal(id) {
+      document.getElementById('val_' + id).textContent = document.getElementById(id).value;
+    }
+
+    async function submitSurvey(e) {
+      e.preventDefault();
+      const payload = {
+        participant_id: document.getElementById('participantId').value.trim(),
+        condition: document.getElementById('condition').value,
+        task_id: document.getElementById('taskId').value,
+        mental_demand: Number(document.getElementById('mental').value),
+        physical_demand: Number(document.getElementById('physical').value),
+        temporal_demand: Number(document.getElementById('temporal').value),
+        performance: Number(document.getElementById('performance').value),
+        effort: Number(document.getElementById('effort').value),
+        frustration: Number(document.getElementById('frustration').value),
+        trust: Number(document.getElementById('trust').value),
+        control: Number(document.getElementById('control').value),
+        notes: document.getElementById('notes').value.trim()
+      };
+
+      try {
+        const res = await fetch('/api/survey', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+
+        if (res.ok) {
+          document.getElementById('submitBtn').disabled = true;
+          document.getElementById('submitBtn').textContent = 'Submitted ✓';
+          document.getElementById('successAlert').style.display = 'block';
+        } else {
+          alert('Failed to save survey. Check server.');
+        }
+      } catch (err) {
+        alert('Network error submitting survey: ' + err.message);
+      }
+    }
+  </script>
+</body>
+</html>

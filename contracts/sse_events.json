@@ -1,0 +1,112 @@
+{
+  "events": {
+    "plan_update": {
+      "description": "Emitted when plan steps change status, are added/edited/expanded, or initially generated.",
+      "fields": {
+        "session_id": "string (UUID or session identifier)",
+        "steps": "array of PlanStep objects: [{step_id, title, instruction, status, confidence, locked}]",
+        "active_step_id": "string (ID of the currently running or paused step)",
+        "checkpoint_id": "integer (current snapshot index)",
+        "override_count": "integer (number of user modifications/overrides)",
+        "require_approval": "boolean (true if adaptive autonomy requires human sign-off before proceeding)"
+      },
+      "example": {
+        "session_id": "sess-hai-101",
+        "steps": [
+          {
+            "step_id": "step_1",
+            "title": "System Architecture Overview",
+            "instruction": "Draft high-level microservices and data-flow topology",
+            "status": "in_progress",
+            "confidence": 0.94,
+            "locked": false
+          },
+          {
+            "step_id": "step_2",
+            "title": "API Gateway & Ingress",
+            "instruction": "Specify gateway routing, rate-limiting and TLS termination",
+            "status": "pending",
+            "confidence": 0.88,
+            "locked": false
+          }
+        ],
+        "active_step_id": "step_1",
+        "checkpoint_id": 1,
+        "override_count": 0,
+        "require_approval": false
+      }
+    },
+    "artifact_patch": {
+      "description": "Emitted when a section of the modular artifact is created, updated, or finalized.",
+      "fields": {
+        "session_id": "string",
+        "step_id": "string",
+        "section_id": "string (unique key for modular artifact section)",
+        "section_title": "string",
+        "content": "string (markdown content of the section)",
+        "op": "string ('replace' | 'append')",
+        "locked": "boolean (whether human has locked this section)",
+        "checkpoint_id": "integer"
+      },
+      "example": {
+        "session_id": "sess-hai-101",
+        "step_id": "step_1",
+        "section_id": "sec_architecture",
+        "section_title": "1. System Architecture Overview",
+        "content": "### Microservices Architecture\n- **Edge Gateway**: Enforces authentication...\n- **State Coordinator**: In-memory state and SSE dispatch...",
+        "op": "replace",
+        "locked": false,
+        "checkpoint_id": 1
+      }
+    },
+    "interrupt_ack": {
+      "description": "Emitted immediately when execution is paused by user interrupt request.",
+      "fields": {
+        "session_id": "string",
+        "status": "string ('paused')",
+        "active_step_id": "string",
+        "timestamp": "ISO 8601 UTC string"
+      },
+      "example": {
+        "session_id": "sess-hai-101",
+        "status": "paused",
+        "active_step_id": "step_2",
+        "timestamp": "2026-11-27T06:30:00.000Z"
+      }
+    },
+    "autonomy_mode": {
+      "description": "Emitted when adaptive autonomy triggers (override_count >= 2) requiring explicit human approval before each step.",
+      "fields": {
+        "session_id": "string",
+        "require_approval": "boolean (true)",
+        "override_count": "integer (>= 2)",
+        "reason": "string (explanation for stepping down autonomy)",
+        "timestamp": "ISO 8601 UTC string"
+      },
+      "example": {
+        "session_id": "sess-hai-101",
+        "require_approval": true,
+        "override_count": 2,
+        "reason": "High user intervention frequency detected (>=2 overrides). Autonomy reduced to Human-in-the-loop.",
+        "timestamp": "2026-11-27T06:30:15.000Z"
+      }
+    },
+    "done": {
+      "description": "Emitted when all plan steps and artifact generation cycles are finished.",
+      "fields": {
+        "session_id": "string",
+        "status": "string ('completed')",
+        "total_steps": "integer",
+        "override_count": "integer",
+        "timestamp": "ISO 8601 UTC string"
+      },
+      "example": {
+        "session_id": "sess-hai-101",
+        "status": "completed",
+        "total_steps": 5,
+        "override_count": 2,
+        "timestamp": "2026-11-27T06:31:00.000Z"
+      }
+    }
+  }
+}

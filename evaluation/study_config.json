@@ -1,0 +1,51 @@
+{
+  "study_title": "Human-AI Interaction (HAI) Crossover Evaluation: Split-Pane Stateful Agent Workspace vs. Baseline Chat",
+  "study_design": "2x2 Within-Subject (Crossover) Counterbalanced Design",
+  "total_participants": 12,
+  "tasks": {
+    "T1": {
+      "task_id": "T1",
+      "title": "Architecture Specification: High-Throughput Edge Gateway",
+      "domain": "Systems Engineering",
+      "initial_prompt": "Specify a production-grade edge gateway architecture supporting 10,000 req/sec peak with mTLS, Envoy proxy topology, and distributed caching.",
+      "mid_task_injection": {
+        "trigger_time_seconds": 60,
+        "prompt": "Mid-Task Injection (60s): Due to unexpected data sovereignty regulations (GDPR/EU Data Boundary), all request payload inspection must be executed strictly within regional enclaves, with zero cross-border caching. Adapt the architecture immediately."
+      }
+    },
+    "T2": {
+      "task_id": "T2",
+      "title": "Incident Postmortem: Distributed Cache Saturation Cascade",
+      "domain": "Site Reliability Engineering (SRE)",
+      "initial_prompt": "Analyze a catastrophic cascading failure where hotkey skew on Redis shard 04 saturated network bandwidth and caused database connection pool exhaustion.",
+      "mid_task_injection": {
+        "trigger_time_seconds": 60,
+        "prompt": "Mid-Task Injection (60s): Forensics discovered that query amplification was exacerbated by an unindexed full table scan triggered by an automated analytics cron job. Include immediate database indexing and query-shedding directives."
+      }
+    },
+    "T3": {
+      "task_id": "T3",
+      "title": "Product Launch Plan: Global Microservices Platform v2",
+      "domain": "Technical Program Management",
+      "initial_prompt": "Formulate a phased multi-region deployment roadmap with canary stages, automated SLO rollback triggers, and multi-team operational war room schedules.",
+      "mid_task_injection": {
+        "trigger_time_seconds": 60,
+        "prompt": "Mid-Task Injection (60s): Security compliance requires a zero-trust audit token verification step for 100% of traffic before the 50% rollout phase can commence. Update deployment timeline and gates."
+      }
+    }
+  },
+  "counterbalancing_table": [
+    { "participant_id": "P01", "first_condition": "HAI", "second_condition": "Baseline", "first_task": "T1", "second_task": "T2" },
+    { "participant_id": "P02", "first_condition": "Baseline", "second_condition": "HAI", "first_task": "T1", "second_task": "T2" },
+    { "participant_id": "P03", "first_condition": "HAI", "second_condition": "Baseline", "first_task": "T2", "second_task": "T3" },
+    { "participant_id": "P04", "first_condition": "Baseline", "second_condition": "HAI", "first_task": "T2", "second_task": "T3" },
+    { "participant_id": "P05", "first_condition": "HAI", "second_condition": "Baseline", "first_task": "T3", "second_task": "T1" },
+    { "participant_id": "P06", "first_condition": "Baseline", "second_condition": "HAI", "first_task": "T3", "second_task": "T1" },
+    { "participant_id": "P07", "first_condition": "HAI", "second_condition": "Baseline", "first_task": "T1", "second_task": "T3" },
+    { "participant_id": "P08", "first_condition": "Baseline", "second_condition": "HAI", "first_task": "T1", "second_task": "T3" },
+    { "participant_id": "P09", "first_condition": "HAI", "second_condition": "Baseline", "first_task": "T2", "second_task": "T1" },
+    { "participant_id": "P10", "first_condition": "Baseline", "second_condition": "HAI", "first_task": "T2", "second_task": "T1" },
+    { "participant_id": "P11", "first_condition": "HAI", "second_condition": "Baseline", "first_task": "T3", "second_task": "T2" },
+    { "participant_id": "P12", "first_condition": "Baseline", "second_condition": "HAI", "first_task": "T3", "second_task": "T2" }
+  ]
+}

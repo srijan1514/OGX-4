@@ -1,0 +1,105 @@
+participant_id,condition,task_id,timestamp,event_type,step_id,override_count,latency_ms,metadata
+test_p0,Baseline,T1,2026-11-27T06:24:07.265513+00:00,self_test,,0,12.50,Telemetry initialized
+test_stream_user,HAI,T1,2026-11-27T06:26:13.828043+00:00,task_start,,0,0.00,Task T1 initialized with 5 steps
+test_stream_user,HAI,T1,2026-11-27T06:26:13.832309+00:00,step_start,step_1,0,0.00,Starting step: Ingress & Edge Topology
+test_stream_user,HAI,T1,2026-11-27T06:26:14.131030+00:00,interrupt,step_1,0,0.00,Session paused by user interrupt
+test_stream_user,HAI,T1,2026-11-27T06:26:14.138618+00:00,override_triggered,step_1,1,0.00,Override #1: Edited step step_1 (Edited Step 1 (First Human Override))
+test_stream_user,HAI,T1,2026-11-27T06:26:14.147330+00:00,override_triggered,step_1,2,0.00,Override #2: Edited step step_2 (Edited Step 2 (Second Human Override))
+test_stream_user,HAI,T1,2026-11-27T06:26:14.154577+00:00,override_triggered,,3,0.00,Override #3: Rollback to checkpoint 0
+test_stream_user,HAI,T1,2026-11-27T06:26:14.156748+00:00,rollback,,3,0.00,Rolled back to checkpoint 0
+test_stream_user,HAI,T1,2026-11-27T06:26:14.160070+00:00,resume,,3,0.00,Session resumed by user
+test_stream_user,HAI,T1,2026-11-27T06:26:14.237884+00:00,step_generated,step_1,3,401.31,Generated 690 chars
+test_stream_user,HAI,T1,2026-11-27T06:26:14.571085+00:00,task_aborted,,3,0.00,Agent task was cancelled
+test_stream_user,HAI,T1,2026-11-27T06:32:49.386859+00:00,task_start,,0,0.00,Task T1 initialized with 5 steps
+test_stream_user,HAI,T1,2026-11-27T06:32:49.391039+00:00,step_start,step_1,0,0.00,Starting step: Ingress & Edge Topology
+test_stream_user,HAI,T1,2026-11-27T06:32:49.708325+00:00,interrupt,step_1,0,0.00,Session paused by user interrupt
+test_stream_user,HAI,T1,2026-11-27T06:32:49.718369+00:00,override_triggered,step_1,1,0.00,Override #1: Edited step step_1 (Edited Step 1 (First Human Override))
+test_stream_user,HAI,T1,2026-11-27T06:32:49.718369+00:00,override_triggered,step_1,2,0.00,Override #2: Edited step step_2 (Edited Step 2 (Second Human Override))
+test_stream_user,HAI,T1,2026-11-27T06:32:49.733435+00:00,override_triggered,,3,0.00,Override #3: Rollback to checkpoint 0
+test_stream_user,HAI,T1,2026-11-27T06:32:49.733435+00:00,rollback,,3,0.00,Rolled back to checkpoint 0
+test_stream_user,HAI,T1,2026-11-27T06:32:49.754400+00:00,resume,,3,0.00,Session resumed by user
+test_stream_user,HAI,T1,2026-11-27T06:32:49.796695+00:00,step_generated,step_1,3,403.06,Generated 690 chars
+test_stream_user,HAI,T1,2026-11-27T06:32:50.195722+00:00,step_start,step_2,3,0.00,Starting step: Edited Step 2 (Second Human Override)
+test_stream_user,HAI,T1,2026-11-27T06:32:50.607520+00:00,step_generated,step_2,3,409.20,Generated 690 chars
+test_stream_user,HAI,T1,2026-11-27T06:32:51.018800+00:00,step_start,step_3,3,0.00,Starting step: Distributed Caching & Invalidation
+test_stream_user,HAI,T1,2026-11-27T06:32:51.418162+00:00,step_generated,step_3,3,396.34,Generated 690 chars
+test_stream_user,HAI,T1,2026-11-27T06:32:51.804044+00:00,step_start,step_4,3,0.00,Starting step: Fault Tolerance & Circuit Breaking
+qa_user_stress_01,HAI,T1,2026-11-27T06:32:52.152724+00:00,task_start,,0,0.00,Task T1 initialized with 5 steps
+qa_user_stress_01,HAI,T1,2026-11-27T06:32:52.155541+00:00,step_start,step_1,0,0.00,Starting step: Ingress & Edge Topology
+qa_user_stress_01,HAI,T1,2026-11-27T06:32:52.161985+00:00,interrupt,step_1,0,0.00,Session paused by user interrupt
+test_stream_user,HAI,T1,2026-11-27T06:32:52.215129+00:00,step_generated,step_4,3,408.18,Generated 690 chars
+qa_user_stress_01,HAI,T1,2026-11-27T06:32:52.231942+00:00,resume,step_1,0,0.00,Session resumed by user
+qa_user_stress_01,HAI,T1,2026-11-27T06:32:52.237924+00:00,interrupt,step_1,0,0.00,Session paused by user interrupt
+qa_user_stress_01,HAI,T1,2026-11-27T06:32:52.294161+00:00,resume,step_1,0,0.00,Session resumed by user
+qa_user_stress_01,HAI,T1,2026-11-27T06:32:52.307775+00:00,step_lock_toggled,step_1,0,0.00,Locked state set to True
+qa_user_stress_01,HAI,T1,2026-11-27T06:32:52.315849+00:00,override_triggered,step_1,1,0.00,Override #1: Edited step step_1 (Human Override: Critical TLS & Ingress Topology)
+qa_user_stress_01,HAI,T1,2026-11-27T06:32:52.324391+00:00,override_triggered,,2,0.00,Override #2: Rollback to checkpoint 0
+qa_user_stress_01,HAI,T1,2026-11-27T06:32:52.328439+00:00,rollback,,2,0.00,Rolled back to checkpoint 0
+qa_user_stress_01,HAI,T1,2026-11-27T06:32:52.544340+00:00,step_generated,step_1,2,385.19,Generated 690 chars
+test_stream_user,HAI,T1,2026-11-27T06:32:52.623769+00:00,step_start,step_5,3,0.00,Starting step: Verification & Observability SLA
+test_stream_user,HAI,T1,2026-11-27T06:32:53.034966+00:00,step_generated,step_5,3,408.79,Generated 690 chars
+test_stream_user,HAI,T1,2026-11-27T06:32:53.444060+00:00,task_complete,,3,0.00,Successfully completed all 5 steps in HAI condition
+P01,Baseline,T1,2026-11-27T07:25:29.153797+00:00,task_start,,0,0.00,Task T1 initiated in Baseline condition
+P01,Baseline,T1,2026-11-27T07:25:35.089709+00:00,prompt_sent,,0,0.00,hi
+P01,Baseline,T1,2026-11-27T07:25:35.489302+00:00,response_received,,0,399.26,### Technical Plan & Specification  **Context Analyzed**: hi...  1. **Core Architecture**: Modular microservices topology with asynchronous event-driv
+test_stream_user,HAI,T1,2026-11-27T07:37:31.472668+00:00,task_start,,0,0.00,Task T1 initialized with 5 steps
+test_stream_user,HAI,T1,2026-11-27T07:37:31.475437+00:00,step_start,step_1,0,0.00,Starting step: Ingress & Edge Topology
+test_stream_user,HAI,T1,2026-11-27T07:37:31.801688+00:00,interrupt,step_1,0,0.00,Session paused by user interrupt
+test_stream_user,HAI,T1,2026-11-27T07:37:31.866066+00:00,override_triggered,step_1,1,0.00,Override #1: Edited step step_1 (Edited Step 1 (First Human Override))
+test_stream_user,HAI,T1,2026-11-27T07:37:31.870310+00:00,override_triggered,step_1,2,0.00,Override #2: Edited step step_2 (Edited Step 2 (Second Human Override))
+test_stream_user,HAI,T1,2026-11-27T07:37:31.875593+00:00,override_triggered,,3,0.00,Override #3: Rollback to checkpoint 0
+test_stream_user,HAI,T1,2026-11-27T07:37:31.877207+00:00,rollback,,3,0.00,Rolled back to checkpoint 0
+test_stream_user,HAI,T1,2026-11-27T07:37:31.883767+00:00,resume,,3,0.00,Session resumed by user
+test_stream_user,HAI,T1,2026-11-27T07:37:31.885275+00:00,step_generated,step_1,3,409.22,Generated 690 chars
+test_stream_user,HAI,T1,2026-11-27T07:37:32.300664+00:00,step_start,step_2,3,0.00,Starting step: Edited Step 2 (Second Human Override)
+test_stream_user,HAI,T1,2026-11-27T07:37:32.306373+00:00,task_aborted,,3,0.00,Agent task was cancelled
+test_stream_user,HAI,T1,2026-11-27T07:42:02.781911+00:00,task_start,,0,0.00,Task T1 initialized with 5 steps
+test_stream_user,HAI,T1,2026-11-27T07:42:02.786812+00:00,step_start,step_1,0,0.00,Starting step: Ingress & Edge Topology
+test_stream_user,HAI,T1,2026-11-27T07:42:03.103137+00:00,interrupt,step_1,0,0.00,Session paused by user interrupt
+test_stream_user,HAI,T1,2026-11-27T07:42:03.110700+00:00,override_triggered,step_1,1,0.00,Override #1: Edited step step_1 (Edited Step 1 (First Human Override))
+test_stream_user,HAI,T1,2026-11-27T07:42:03.113556+00:00,override_triggered,step_1,2,0.00,Override #2: Edited step step_2 (Edited Step 2 (Second Human Override))
+test_stream_user,HAI,T1,2026-11-27T07:42:03.119140+00:00,override_triggered,,3,0.00,Override #3: Rollback to checkpoint 0
+test_stream_user,HAI,T1,2026-11-27T07:42:03.121908+00:00,rollback,,3,0.00,Rolled back to checkpoint 0
+test_stream_user,HAI,T1,2026-11-27T07:42:03.127817+00:00,resume,,3,0.00,Session resumed by user
+test_stream_user,HAI,T1,2026-11-27T07:42:03.193980+00:00,step_generated,step_1,3,405.24,Generated 690 chars
+test_stream_user,HAI,T1,2026-11-27T07:42:03.551079+00:00,task_aborted,,3,0.00,Agent task was cancelled
+test_stream_user,HAI,T1,2026-11-27T07:42:24.744818+00:00,task_start,,0,0.00,Task T1 initialized with 5 steps
+test_stream_user,HAI,T1,2026-11-27T07:42:24.748499+00:00,step_start,step_1,0,0.00,Starting step: Ingress & Edge Topology
+test_stream_user,HAI,T1,2026-11-27T07:42:25.058301+00:00,interrupt,step_1,0,0.00,Session paused by user interrupt
+test_stream_user,HAI,T1,2026-11-27T07:42:25.063333+00:00,override_triggered,step_1,1,0.00,Override #1: Edited step step_1 (Edited Step 1 (First Human Override))
+test_stream_user,HAI,T1,2026-11-27T07:42:25.066071+00:00,override_triggered,step_1,2,0.00,Override #2: Edited step step_2 (Edited Step 2 (Second Human Override))
+test_stream_user,HAI,T1,2026-11-27T07:42:25.073022+00:00,override_triggered,step_1,3,0.00,Override #3: Expanded step step_1 into sub-steps
+test_stream_user,HAI,T1,2026-11-27T07:42:25.078551+00:00,override_triggered,,4,0.00,Override #4: Rollback to checkpoint 0
+test_stream_user,HAI,T1,2026-11-27T07:42:25.080564+00:00,rollback,,4,0.00,Rolled back to checkpoint 0
+test_stream_user,HAI,T1,2026-11-27T07:42:25.085313+00:00,resume,,4,0.00,Session resumed by user
+test_stream_user,HAI,T1,2026-11-27T07:42:25.148668+00:00,step_generated,step_1,4,397.25,Generated 690 chars
+test_stream_user,HAI,T1,2026-11-27T07:42:25.490448+00:00,task_aborted,,4,0.00,Agent task was cancelled
+qa_user_stress_01,HAI,T1,2026-11-27T07:44:47.241123+00:00,task_start,,0,0.00,Task T1 initialized with 5 steps
+qa_user_stress_01,HAI,T1,2026-11-27T07:44:47.245633+00:00,step_start,step_1,0,0.00,Starting step: Ingress & Edge Topology
+qa_user_stress_01,HAI,T1,2026-11-27T07:44:47.253583+00:00,interrupt,step_1,0,0.00,Session paused by user interrupt
+qa_user_stress_01,HAI,T1,2026-11-27T07:44:47.316234+00:00,resume,step_1,0,0.00,Session resumed by user
+qa_user_stress_01,HAI,T1,2026-11-27T07:44:47.322231+00:00,interrupt,step_1,0,0.00,Session paused by user interrupt
+qa_user_stress_01,HAI,T1,2026-11-27T07:44:47.386404+00:00,resume,step_1,0,0.00,Session resumed by user
+qa_user_stress_01,HAI,T1,2026-11-27T07:44:47.393529+00:00,step_lock_toggled,step_1,0,0.00,Locked state set to True
+qa_user_stress_01,HAI,T1,2026-11-27T07:44:47.399949+00:00,override_triggered,step_1,1,0.00,Override #1: Edited step step_1 (Human Override: Critical TLS & Ingress Topology)
+qa_user_stress_01,HAI,T1,2026-11-27T07:44:47.405794+00:00,override_triggered,,2,0.00,Override #2: Rollback to checkpoint 0
+qa_user_stress_01,HAI,T1,2026-11-27T07:44:47.407535+00:00,rollback,,2,0.00,Rolled back to checkpoint 0
+qa_user_stress_01,HAI,T1,2026-11-27T07:44:47.646052+00:00,step_generated,step_1,2,398.48,Generated 690 chars
+P01,HAI,T1,2026-11-27T07:45:34.802648+00:00,task_start,,0,0.00,Task T1 initialized with 5 steps
+P01,HAI,T1,2026-11-27T07:45:34.803728+00:00,step_start,step_1,0,0.00,Starting step: Ingress & Edge Topology
+P01,HAI,T1,2026-11-27T07:45:35.213073+00:00,step_generated,step_1,0,407.95,Generated 690 chars
+P01,HAI,T1,2026-11-27T07:45:35.617382+00:00,step_start,step_2,0,0.00,Starting step: Stateful Session Protocol
+P01,HAI,T1,2026-11-27T07:45:36.020690+00:00,step_generated,step_2,0,402.02,Generated 690 chars
+P01,HAI,T1,2026-11-27T07:45:36.410952+00:00,step_start,step_3,0,0.00,Starting step: Distributed Caching & Invalidation
+P01,HAI,T1,2026-11-27T07:45:36.831028+00:00,step_generated,step_3,0,418.66,Generated 690 chars
+P01,HAI,T1,2026-11-27T07:45:37.237430+00:00,step_start,step_4,0,0.00,Starting step: Fault Tolerance & Circuit Breaking
+P01,HAI,T1,2026-11-27T07:45:37.656364+00:00,step_generated,step_4,0,417.38,Generated 690 chars
+P01,HAI,T1,2026-11-27T07:45:38.058293+00:00,step_start,step_5,0,0.00,Starting step: Verification & Observability SLA
+P01,HAI,T1,2026-11-27T07:45:38.462136+00:00,step_generated,step_5,0,402.28,Generated 690 chars
+P01,HAI,T1,2026-11-27T07:45:38.850176+00:00,task_complete,,0,0.00,Successfully completed all 5 steps in HAI condition
+P01,Baseline,T1,2026-11-27T07:45:59.679632+00:00,task_start,,0,0.00,Task T1 initiated in Baseline condition
+P01,Baseline,T1,2026-11-27T07:46:22.403209+00:00,prompt_sent,,0,0.00,give me the list off students
+P01,Baseline,T1,2026-11-27T07:46:22.800996+00:00,response_received,,0,396.70,### Technical Plan & Specification  **Context Analyzed**: give me the list off students...  1. **Core Architecture**: Modular microservices topology w
+P01,Baseline,T1,2026-11-27T07:46:39.912056+00:00,task_complete,,0,0.00,Task T1 marked complete by participant
+P01,Baseline,T1,2026-11-27T07:52:45.532505+00:00,task_start,,0,0.00,Task T1 initiated in Baseline condition
+P01,Baseline,T1,2026-11-27T07:53:39.704909+00:00,task_complete,,0,0.00,Task T1 marked complete by participant

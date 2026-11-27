@@ -1,0 +1,259 @@
+participant_id,condition,task_id,timestamp,event_type,step_id,override_count,latency_ms,metadata
+P01,HAI,T1,2026-11-20T10:00:00+00:00,task_start,,0,0.00,Task T1 started in HAI condition
+P01,HAI,T1,2026-11-20T10:00:25+00:00,step_start,step_1,0,0.00,Step step_1 initiated
+P01,HAI,T1,2026-11-20T10:00:25.409000+00:00,step_generated,step_1,0,409.66,Modular artifact patch generated
+P01,HAI,T1,2026-11-20T10:00:50+00:00,step_start,step_2,1,0.00,Step step_2 initiated
+P01,HAI,T1,2026-11-20T10:00:50.389000+00:00,step_generated,step_2,1,389.80,Modular artifact patch generated
+P01,HAI,T1,2026-11-20T10:01:15+00:00,step_start,step_3,1,0.00,Step step_3 initiated
+P01,HAI,T1,2026-11-20T10:01:15.385000+00:00,step_generated,step_3,1,385.58,Modular artifact patch generated
+P01,HAI,T1,2026-11-20T10:01:40+00:00,step_start,step_4,1,0.00,Step step_4 initiated
+P01,HAI,T1,2026-11-20T10:01:40.384000+00:00,step_generated,step_4,1,384.10,Modular artifact patch generated
+P01,HAI,T1,2026-11-20T10:02:05+00:00,step_start,step_5,1,0.00,Step step_5 initiated
+P01,HAI,T1,2026-11-20T10:02:05.409000+00:00,step_generated,step_5,1,409.63,Modular artifact patch generated
+P01,HAI,T1,2026-11-20T10:03:11.154144+00:00,task_complete,,1,191154.14,Task completed in 191.2s
+P01,Baseline,T2,2026-11-20T10:45:00+00:00,task_start,,0,0.00,Task T2 started in Baseline condition
+P01,Baseline,T2,2026-11-20T10:46:20+00:00,prompt_sent,,0,0.00,Turn 1 user prompt
+P01,Baseline,T2,2026-11-20T10:46:20.418000+00:00,response_received,,0,418.06,Turn 1 response received
+P01,Baseline,T2,2026-11-20T10:47:40+00:00,prompt_sent,,0,0.00,Turn 2 user prompt
+P01,Baseline,T2,2026-11-20T10:47:40.425000+00:00,response_received,,0,425.80,Turn 2 response received
+P01,Baseline,T2,2026-11-20T10:49:00+00:00,prompt_sent,,0,0.00,Turn 3 user prompt
+P01,Baseline,T2,2026-11-20T10:49:00.425000+00:00,response_received,,0,425.07,Turn 3 response received
+P01,Baseline,T2,2026-11-20T10:50:58.262435+00:00,task_complete,,0,358262.43,Baseline task completed in 358.3s
+P02,Baseline,T2,2026-11-20T12:00:00+00:00,task_start,,0,0.00,Task T2 started in Baseline condition
+P02,Baseline,T2,2026-11-20T12:01:20+00:00,prompt_sent,,0,0.00,Turn 1 user prompt
+P02,Baseline,T2,2026-11-20T12:01:20.411000+00:00,response_received,,0,411.13,Turn 1 response received
+P02,Baseline,T2,2026-11-20T12:02:40+00:00,prompt_sent,,0,0.00,Turn 2 user prompt
+P02,Baseline,T2,2026-11-20T12:02:40.403000+00:00,response_received,,0,403.89,Turn 2 response received
+P02,Baseline,T2,2026-11-20T12:04:00+00:00,prompt_sent,,0,0.00,Turn 3 user prompt
+P02,Baseline,T2,2026-11-20T12:04:00.400000+00:00,response_received,,0,400.77,Turn 3 response received
+P02,Baseline,T2,2026-11-20T12:05:00.755711+00:00,task_complete,,0,300755.71,Baseline task completed in 300.8s
+P02,HAI,T3,2026-11-20T12:45:00+00:00,task_start,,0,0.00,Task T3 started in HAI condition
+P02,HAI,T3,2026-11-20T12:45:25+00:00,step_start,step_1,0,0.00,Step step_1 initiated
+P02,HAI,T3,2026-11-20T12:45:25.401000+00:00,step_generated,step_1,0,401.45,Modular artifact patch generated
+P02,HAI,T3,2026-11-20T12:45:50+00:00,step_start,step_2,1,0.00,Step step_2 initiated
+P02,HAI,T3,2026-11-20T12:45:50.418000+00:00,step_generated,step_2,1,418.92,Modular artifact patch generated
+P02,HAI,T3,2026-11-20T12:46:15+00:00,step_start,step_3,1,0.00,Step step_3 initiated
+P02,HAI,T3,2026-11-20T12:46:15.395000+00:00,step_generated,step_3,1,395.14,Modular artifact patch generated
+P02,HAI,T3,2026-11-20T12:46:40+00:00,step_start,step_4,2,0.00,Step step_4 initiated
+P02,HAI,T3,2026-11-20T12:46:40.402000+00:00,step_generated,step_4,2,402.08,Modular artifact patch generated
+P02,HAI,T3,2026-11-20T12:47:05+00:00,step_start,step_5,2,0.00,Step step_5 initiated
+P02,HAI,T3,2026-11-20T12:47:05.413000+00:00,step_generated,step_5,2,413.18,Modular artifact patch generated
+P02,HAI,T3,2026-11-20T12:46:10+00:00,override_triggered,step_2,2,0.00,User edited step parameters
+P02,HAI,T3,2026-11-20T12:46:15+00:00,autonomy_mode,step_2,2,0.00,Adaptive autonomy triggered
+P02,HAI,T3,2026-11-20T12:48:24.570262+00:00,task_complete,,3,204570.26,Task completed in 204.6s
+P03,HAI,T3,2026-11-20T14:00:00+00:00,task_start,,0,0.00,Task T3 started in HAI condition
+P03,HAI,T3,2026-11-20T14:00:25+00:00,step_start,step_1,0,0.00,Step step_1 initiated
+P03,HAI,T3,2026-11-20T14:00:25.414000+00:00,step_generated,step_1,0,414.21,Modular artifact patch generated
+P03,HAI,T3,2026-11-20T14:00:50+00:00,step_start,step_2,1,0.00,Step step_2 initiated
+P03,HAI,T3,2026-11-20T14:00:50.414000+00:00,step_generated,step_2,1,414.66,Modular artifact patch generated
+P03,HAI,T3,2026-11-20T14:01:15+00:00,step_start,step_3,1,0.00,Step step_3 initiated
+P03,HAI,T3,2026-11-20T14:01:15.395000+00:00,step_generated,step_3,1,395.21,Modular artifact patch generated
+P03,HAI,T3,2026-11-20T14:01:40+00:00,step_start,step_4,1,0.00,Step step_4 initiated
+P03,HAI,T3,2026-11-20T14:01:40.398000+00:00,step_generated,step_4,1,398.14,Modular artifact patch generated
+P03,HAI,T3,2026-11-20T14:02:05+00:00,step_start,step_5,1,0.00,Step step_5 initiated
+P03,HAI,T3,2026-11-20T14:02:05.413000+00:00,step_generated,step_5,1,413.36,Modular artifact patch generated
+P03,HAI,T3,2026-11-20T14:02:43.151037+00:00,task_complete,,1,163151.04,Task completed in 163.2s
+P03,Baseline,T1,2026-11-20T14:45:00+00:00,task_start,,0,0.00,Task T1 started in Baseline condition
+P03,Baseline,T1,2026-11-20T14:46:20+00:00,prompt_sent,,0,0.00,Turn 1 user prompt
+P03,Baseline,T1,2026-11-20T14:46:20.421000+00:00,response_received,,0,421.75,Turn 1 response received
+P03,Baseline,T1,2026-11-20T14:47:40+00:00,prompt_sent,,0,0.00,Turn 2 user prompt
+P03,Baseline,T1,2026-11-20T14:47:40.416000+00:00,response_received,,0,416.71,Turn 2 response received
+P03,Baseline,T1,2026-11-20T14:49:00+00:00,prompt_sent,,0,0.00,Turn 3 user prompt
+P03,Baseline,T1,2026-11-20T14:49:00.402000+00:00,response_received,,0,402.24,Turn 3 response received
+P03,Baseline,T1,2026-11-20T14:49:49.282326+00:00,task_complete,,0,289282.33,Baseline task completed in 289.3s
+P04,Baseline,T1,2026-11-20T16:00:00+00:00,task_start,,0,0.00,Task T1 started in Baseline condition
+P04,Baseline,T1,2026-11-20T16:01:20+00:00,prompt_sent,,0,0.00,Turn 1 user prompt
+P04,Baseline,T1,2026-11-20T16:01:20.431000+00:00,response_received,,0,431.09,Turn 1 response received
+P04,Baseline,T1,2026-11-20T16:02:40+00:00,prompt_sent,,0,0.00,Turn 2 user prompt
+P04,Baseline,T1,2026-11-20T16:02:40.430000+00:00,response_received,,0,430.25,Turn 2 response received
+P04,Baseline,T1,2026-11-20T16:04:00+00:00,prompt_sent,,0,0.00,Turn 3 user prompt
+P04,Baseline,T1,2026-11-20T16:04:00.410000+00:00,response_received,,0,410.06,Turn 3 response received
+P04,Baseline,T1,2026-11-20T16:04:47.271933+00:00,task_complete,,0,287271.93,Baseline task completed in 287.3s
+P04,HAI,T2,2026-11-20T16:45:00+00:00,task_start,,0,0.00,Task T2 started in HAI condition
+P04,HAI,T2,2026-11-20T16:45:25+00:00,step_start,step_1,0,0.00,Step step_1 initiated
+P04,HAI,T2,2026-11-20T16:45:25.390000+00:00,step_generated,step_1,0,390.60,Modular artifact patch generated
+P04,HAI,T2,2026-11-20T16:45:50+00:00,step_start,step_2,1,0.00,Step step_2 initiated
+P04,HAI,T2,2026-11-20T16:45:50.389000+00:00,step_generated,step_2,1,389.87,Modular artifact patch generated
+P04,HAI,T2,2026-11-20T16:46:15+00:00,step_start,step_3,1,0.00,Step step_3 initiated
+P04,HAI,T2,2026-11-20T16:46:15.402000+00:00,step_generated,step_3,1,402.45,Modular artifact patch generated
+P04,HAI,T2,2026-11-20T16:46:40+00:00,step_start,step_4,2,0.00,Step step_4 initiated
+P04,HAI,T2,2026-11-20T16:46:40.390000+00:00,step_generated,step_4,2,390.51,Modular artifact patch generated
+P04,HAI,T2,2026-11-20T16:47:05+00:00,step_start,step_5,2,0.00,Step step_5 initiated
+P04,HAI,T2,2026-11-20T16:47:05.403000+00:00,step_generated,step_5,2,403.38,Modular artifact patch generated
+P04,HAI,T2,2026-11-20T16:46:10+00:00,override_triggered,step_2,2,0.00,User edited step parameters
+P04,HAI,T2,2026-11-20T16:46:15+00:00,autonomy_mode,step_2,2,0.00,Adaptive autonomy triggered
+P04,HAI,T2,2026-11-20T16:48:11.428150+00:00,task_complete,,2,191428.15,Task completed in 191.4s
+P05,HAI,T2,2026-11-20T18:00:00+00:00,task_start,,0,0.00,Task T2 started in HAI condition
+P05,HAI,T2,2026-11-20T18:00:25+00:00,step_start,step_1,0,0.00,Step step_1 initiated
+P05,HAI,T2,2026-11-20T18:00:25.405000+00:00,step_generated,step_1,0,405.10,Modular artifact patch generated
+P05,HAI,T2,2026-11-20T18:00:50+00:00,step_start,step_2,1,0.00,Step step_2 initiated
+P05,HAI,T2,2026-11-20T18:00:50.411000+00:00,step_generated,step_2,1,411.68,Modular artifact patch generated
+P05,HAI,T2,2026-11-20T18:01:15+00:00,step_start,step_3,1,0.00,Step step_3 initiated
+P05,HAI,T2,2026-11-20T18:01:15.396000+00:00,step_generated,step_3,1,396.89,Modular artifact patch generated
+P05,HAI,T2,2026-11-20T18:01:40+00:00,step_start,step_4,2,0.00,Step step_4 initiated
+P05,HAI,T2,2026-11-20T18:01:40.382000+00:00,step_generated,step_4,2,382.54,Modular artifact patch generated
+P05,HAI,T2,2026-11-20T18:02:05+00:00,step_start,step_5,2,0.00,Step step_5 initiated
+P05,HAI,T2,2026-11-20T18:02:05.395000+00:00,step_generated,step_5,2,395.26,Modular artifact patch generated
+P05,HAI,T2,2026-11-20T18:01:10+00:00,override_triggered,step_2,2,0.00,User edited step parameters
+P05,HAI,T2,2026-11-20T18:01:15+00:00,autonomy_mode,step_2,2,0.00,Adaptive autonomy triggered
+P05,HAI,T2,2026-11-20T18:03:28.888233+00:00,task_complete,,2,208888.23,Task completed in 208.9s
+P05,Baseline,T3,2026-11-20T18:45:00+00:00,task_start,,0,0.00,Task T3 started in Baseline condition
+P05,Baseline,T3,2026-11-20T18:46:20+00:00,prompt_sent,,0,0.00,Turn 1 user prompt
+P05,Baseline,T3,2026-11-20T18:46:20.403000+00:00,response_received,,0,403.34,Turn 1 response received
+P05,Baseline,T3,2026-11-20T18:47:40+00:00,prompt_sent,,0,0.00,Turn 2 user prompt
+P05,Baseline,T3,2026-11-20T18:47:40.422000+00:00,response_received,,0,422.05,Turn 2 response received
+P05,Baseline,T3,2026-11-20T18:49:00+00:00,prompt_sent,,0,0.00,Turn 3 user prompt
+P05,Baseline,T3,2026-11-20T18:49:00.395000+00:00,response_received,,0,395.58,Turn 3 response received
+P05,Baseline,T3,2026-11-20T18:50:49.806143+00:00,task_complete,,0,349806.14,Baseline task completed in 349.8s
+P06,Baseline,T3,2026-11-20T20:00:00+00:00,task_start,,0,0.00,Task T3 started in Baseline condition
+P06,Baseline,T3,2026-11-20T20:01:20+00:00,prompt_sent,,0,0.00,Turn 1 user prompt
+P06,Baseline,T3,2026-11-20T20:01:20.435000+00:00,response_received,,0,435.63,Turn 1 response received
+P06,Baseline,T3,2026-11-20T20:02:40+00:00,prompt_sent,,0,0.00,Turn 2 user prompt
+P06,Baseline,T3,2026-11-20T20:02:40.433000+00:00,response_received,,0,433.53,Turn 2 response received
+P06,Baseline,T3,2026-11-20T20:04:00+00:00,prompt_sent,,0,0.00,Turn 3 user prompt
+P06,Baseline,T3,2026-11-20T20:04:00.404000+00:00,response_received,,0,404.92,Turn 3 response received
+P06,Baseline,T3,2026-11-20T20:05:03.224744+00:00,task_complete,,0,303224.74,Baseline task completed in 303.2s
+P06,HAI,T1,2026-11-20T20:45:00+00:00,task_start,,0,0.00,Task T1 started in HAI condition
+P06,HAI,T1,2026-11-20T20:45:25+00:00,step_start,step_1,0,0.00,Step step_1 initiated
+P06,HAI,T1,2026-11-20T20:45:25.416000+00:00,step_generated,step_1,0,416.74,Modular artifact patch generated
+P06,HAI,T1,2026-11-20T20:45:50+00:00,step_start,step_2,1,0.00,Step step_2 initiated
+P06,HAI,T1,2026-11-20T20:45:50.403000+00:00,step_generated,step_2,1,403.96,Modular artifact patch generated
+P06,HAI,T1,2026-11-20T20:46:15+00:00,step_start,step_3,1,0.00,Step step_3 initiated
+P06,HAI,T1,2026-11-20T20:46:15.399000+00:00,step_generated,step_3,1,399.54,Modular artifact patch generated
+P06,HAI,T1,2026-11-20T20:46:40+00:00,step_start,step_4,2,0.00,Step step_4 initiated
+P06,HAI,T1,2026-11-20T20:46:40.384000+00:00,step_generated,step_4,2,384.47,Modular artifact patch generated
+P06,HAI,T1,2026-11-20T20:47:05+00:00,step_start,step_5,2,0.00,Step step_5 initiated
+P06,HAI,T1,2026-11-20T20:47:05.394000+00:00,step_generated,step_5,2,394.52,Modular artifact patch generated
+P06,HAI,T1,2026-11-20T20:46:10+00:00,override_triggered,step_2,2,0.00,User edited step parameters
+P06,HAI,T1,2026-11-20T20:46:15+00:00,autonomy_mode,step_2,2,0.00,Adaptive autonomy triggered
+P06,HAI,T1,2026-11-20T20:48:22.290118+00:00,task_complete,,4,202290.12,Task completed in 202.3s
+P07,HAI,T1,2026-11-20T22:00:00+00:00,task_start,,0,0.00,Task T1 started in HAI condition
+P07,HAI,T1,2026-11-20T22:00:25+00:00,step_start,step_1,0,0.00,Step step_1 initiated
+P07,HAI,T1,2026-11-20T22:00:25.410000+00:00,step_generated,step_1,0,410.63,Modular artifact patch generated
+P07,HAI,T1,2026-11-20T22:00:50+00:00,step_start,step_2,1,0.00,Step step_2 initiated
+P07,HAI,T1,2026-11-20T22:00:50.385000+00:00,step_generated,step_2,1,385.14,Modular artifact patch generated
+P07,HAI,T1,2026-11-20T22:01:15+00:00,step_start,step_3,1,0.00,Step step_3 initiated
+P07,HAI,T1,2026-11-20T22:01:15.399000+00:00,step_generated,step_3,1,399.01,Modular artifact patch generated
+P07,HAI,T1,2026-11-20T22:01:40+00:00,step_start,step_4,2,0.00,Step step_4 initiated
+P07,HAI,T1,2026-11-20T22:01:40.401000+00:00,step_generated,step_4,2,401.99,Modular artifact patch generated
+P07,HAI,T1,2026-11-20T22:02:05+00:00,step_start,step_5,2,0.00,Step step_5 initiated
+P07,HAI,T1,2026-11-20T22:02:05.390000+00:00,step_generated,step_5,2,390.60,Modular artifact patch generated
+P07,HAI,T1,2026-11-20T22:01:10+00:00,override_triggered,step_2,2,0.00,User edited step parameters
+P07,HAI,T1,2026-11-20T22:01:15+00:00,autonomy_mode,step_2,2,0.00,Adaptive autonomy triggered
+P07,HAI,T1,2026-11-20T22:02:25.537001+00:00,task_complete,,4,145537.00,Task completed in 145.5s
+P07,Baseline,T2,2026-11-20T22:45:00+00:00,task_start,,0,0.00,Task T2 started in Baseline condition
+P07,Baseline,T2,2026-11-20T22:46:20+00:00,prompt_sent,,0,0.00,Turn 1 user prompt
+P07,Baseline,T2,2026-11-20T22:46:20.422000+00:00,response_received,,0,422.49,Turn 1 response received
+P07,Baseline,T2,2026-11-20T22:47:40+00:00,prompt_sent,,0,0.00,Turn 2 user prompt
+P07,Baseline,T2,2026-11-20T22:47:40.411000+00:00,response_received,,0,411.91,Turn 2 response received
+P07,Baseline,T2,2026-11-20T22:49:00+00:00,prompt_sent,,0,0.00,Turn 3 user prompt
+P07,Baseline,T2,2026-11-20T22:49:00.415000+00:00,response_received,,0,415.88,Turn 3 response received
+P07,Baseline,T2,2026-11-20T22:51:49.369416+00:00,task_complete,,0,409369.42,Baseline task completed in 409.4s
+P08,Baseline,T2,2026-11-21T00:00:00+00:00,task_start,,0,0.00,Task T2 started in Baseline condition
+P08,Baseline,T2,2026-11-21T00:01:20+00:00,prompt_sent,,0,0.00,Turn 1 user prompt
+P08,Baseline,T2,2026-11-21T00:01:20.393000+00:00,response_received,,0,393.55,Turn 1 response received
+P08,Baseline,T2,2026-11-21T00:02:40+00:00,prompt_sent,,0,0.00,Turn 2 user prompt
+P08,Baseline,T2,2026-11-21T00:02:40.421000+00:00,response_received,,0,421.56,Turn 2 response received
+P08,Baseline,T2,2026-11-21T00:04:00+00:00,prompt_sent,,0,0.00,Turn 3 user prompt
+P08,Baseline,T2,2026-11-21T00:04:00.401000+00:00,response_received,,0,401.45,Turn 3 response received
+P08,Baseline,T2,2026-11-21T00:05:08.628260+00:00,task_complete,,0,308628.26,Baseline task completed in 308.6s
+P08,HAI,T3,2026-11-21T00:45:00+00:00,task_start,,0,0.00,Task T3 started in HAI condition
+P08,HAI,T3,2026-11-21T00:45:25+00:00,step_start,step_1,0,0.00,Step step_1 initiated
+P08,HAI,T3,2026-11-21T00:45:25.403000+00:00,step_generated,step_1,0,403.05,Modular artifact patch generated
+P08,HAI,T3,2026-11-21T00:45:50+00:00,step_start,step_2,1,0.00,Step step_2 initiated
+P08,HAI,T3,2026-11-21T00:45:50.389000+00:00,step_generated,step_2,1,389.72,Modular artifact patch generated
+P08,HAI,T3,2026-11-21T00:46:15+00:00,step_start,step_3,1,0.00,Step step_3 initiated
+P08,HAI,T3,2026-11-21T00:46:15.398000+00:00,step_generated,step_3,1,398.92,Modular artifact patch generated
+P08,HAI,T3,2026-11-21T00:46:40+00:00,step_start,step_4,2,0.00,Step step_4 initiated
+P08,HAI,T3,2026-11-21T00:46:40.396000+00:00,step_generated,step_4,2,396.28,Modular artifact patch generated
+P08,HAI,T3,2026-11-21T00:47:05+00:00,step_start,step_5,2,0.00,Step step_5 initiated
+P08,HAI,T3,2026-11-21T00:47:05.383000+00:00,step_generated,step_5,2,383.77,Modular artifact patch generated
+P08,HAI,T3,2026-11-21T00:46:10+00:00,override_triggered,step_2,2,0.00,User edited step parameters
+P08,HAI,T3,2026-11-21T00:46:15+00:00,autonomy_mode,step_2,2,0.00,Adaptive autonomy triggered
+P08,HAI,T3,2026-11-21T00:47:30.584948+00:00,task_complete,,4,150584.95,Task completed in 150.6s
+P09,HAI,T3,2026-11-21T02:00:00+00:00,task_start,,0,0.00,Task T3 started in HAI condition
+P09,HAI,T3,2026-11-21T02:00:25+00:00,step_start,step_1,0,0.00,Step step_1 initiated
+P09,HAI,T3,2026-11-21T02:00:25.382000+00:00,step_generated,step_1,0,382.42,Modular artifact patch generated
+P09,HAI,T3,2026-11-21T02:00:50+00:00,step_start,step_2,1,0.00,Step step_2 initiated
+P09,HAI,T3,2026-11-21T02:00:50.409000+00:00,step_generated,step_2,1,409.13,Modular artifact patch generated
+P09,HAI,T3,2026-11-21T02:01:15+00:00,step_start,step_3,1,0.00,Step step_3 initiated
+P09,HAI,T3,2026-11-21T02:01:15.412000+00:00,step_generated,step_3,1,412.02,Modular artifact patch generated
+P09,HAI,T3,2026-11-21T02:01:40+00:00,step_start,step_4,1,0.00,Step step_4 initiated
+P09,HAI,T3,2026-11-21T02:01:40.384000+00:00,step_generated,step_4,1,384.37,Modular artifact patch generated
+P09,HAI,T3,2026-11-21T02:02:05+00:00,step_start,step_5,1,0.00,Step step_5 initiated
+P09,HAI,T3,2026-11-21T02:02:05.387000+00:00,step_generated,step_5,1,387.66,Modular artifact patch generated
+P09,HAI,T3,2026-11-21T02:03:12.276439+00:00,task_complete,,1,192276.44,Task completed in 192.3s
+P09,Baseline,T1,2026-11-21T02:45:00+00:00,task_start,,0,0.00,Task T1 started in Baseline condition
+P09,Baseline,T1,2026-11-21T02:46:20+00:00,prompt_sent,,0,0.00,Turn 1 user prompt
+P09,Baseline,T1,2026-11-21T02:46:20.430000+00:00,response_received,,0,430.40,Turn 1 response received
+P09,Baseline,T1,2026-11-21T02:47:40+00:00,prompt_sent,,0,0.00,Turn 2 user prompt
+P09,Baseline,T1,2026-11-21T02:47:40.432000+00:00,response_received,,0,432.80,Turn 2 response received
+P09,Baseline,T1,2026-11-21T02:49:00+00:00,prompt_sent,,0,0.00,Turn 3 user prompt
+P09,Baseline,T1,2026-11-21T02:49:00.394000+00:00,response_received,,0,394.90,Turn 3 response received
+P09,Baseline,T1,2026-11-21T02:49:49.800035+00:00,task_complete,,0,289800.04,Baseline task completed in 289.8s
+P10,Baseline,T1,2026-11-21T04:00:00+00:00,task_start,,0,0.00,Task T1 started in Baseline condition
+P10,Baseline,T1,2026-11-21T04:01:20+00:00,prompt_sent,,0,0.00,Turn 1 user prompt
+P10,Baseline,T1,2026-11-21T04:01:20.435000+00:00,response_received,,0,435.12,Turn 1 response received
+P10,Baseline,T1,2026-11-21T04:02:40+00:00,prompt_sent,,0,0.00,Turn 2 user prompt
+P10,Baseline,T1,2026-11-21T04:02:40.398000+00:00,response_received,,0,398.23,Turn 2 response received
+P10,Baseline,T1,2026-11-21T04:04:00+00:00,prompt_sent,,0,0.00,Turn 3 user prompt
+P10,Baseline,T1,2026-11-21T04:04:00.390000+00:00,response_received,,0,390.11,Turn 3 response received
+P10,Baseline,T1,2026-11-21T04:06:32.404551+00:00,task_complete,,0,392404.55,Baseline task completed in 392.4s
+P10,HAI,T2,2026-11-21T04:45:00+00:00,task_start,,0,0.00,Task T2 started in HAI condition
+P10,HAI,T2,2026-11-21T04:45:25+00:00,step_start,step_1,0,0.00,Step step_1 initiated
+P10,HAI,T2,2026-11-21T04:45:25.386000+00:00,step_generated,step_1,0,386.19,Modular artifact patch generated
+P10,HAI,T2,2026-11-21T04:45:50+00:00,step_start,step_2,1,0.00,Step step_2 initiated
+P10,HAI,T2,2026-11-21T04:45:50.391000+00:00,step_generated,step_2,1,391.87,Modular artifact patch generated
+P10,HAI,T2,2026-11-21T04:46:15+00:00,step_start,step_3,1,0.00,Step step_3 initiated
+P10,HAI,T2,2026-11-21T04:46:15.418000+00:00,step_generated,step_3,1,418.75,Modular artifact patch generated
+P10,HAI,T2,2026-11-21T04:46:40+00:00,step_start,step_4,2,0.00,Step step_4 initiated
+P10,HAI,T2,2026-11-21T04:46:40.403000+00:00,step_generated,step_4,2,403.17,Modular artifact patch generated
+P10,HAI,T2,2026-11-21T04:47:05+00:00,step_start,step_5,2,0.00,Step step_5 initiated
+P10,HAI,T2,2026-11-21T04:47:05.401000+00:00,step_generated,step_5,2,401.69,Modular artifact patch generated
+P10,HAI,T2,2026-11-21T04:46:10+00:00,override_triggered,step_2,2,0.00,User edited step parameters
+P10,HAI,T2,2026-11-21T04:46:15+00:00,autonomy_mode,step_2,2,0.00,Adaptive autonomy triggered
+P10,HAI,T2,2026-11-21T04:48:04.461466+00:00,task_complete,,3,184461.47,Task completed in 184.5s
+P11,HAI,T2,2026-11-21T06:00:00+00:00,task_start,,0,0.00,Task T2 started in HAI condition
+P11,HAI,T2,2026-11-21T06:00:25+00:00,step_start,step_1,0,0.00,Step step_1 initiated
+P11,HAI,T2,2026-11-21T06:00:25.383000+00:00,step_generated,step_1,0,383.20,Modular artifact patch generated
+P11,HAI,T2,2026-11-21T06:00:50+00:00,step_start,step_2,1,0.00,Step step_2 initiated
+P11,HAI,T2,2026-11-21T06:00:50.387000+00:00,step_generated,step_2,1,387.43,Modular artifact patch generated
+P11,HAI,T2,2026-11-21T06:01:15+00:00,step_start,step_3,1,0.00,Step step_3 initiated
+P11,HAI,T2,2026-11-21T06:01:15.403000+00:00,step_generated,step_3,1,403.80,Modular artifact patch generated
+P11,HAI,T2,2026-11-21T06:01:40+00:00,step_start,step_4,2,0.00,Step step_4 initiated
+P11,HAI,T2,2026-11-21T06:01:40.407000+00:00,step_generated,step_4,2,407.01,Modular artifact patch generated
+P11,HAI,T2,2026-11-21T06:02:05+00:00,step_start,step_5,2,0.00,Step step_5 initiated
+P11,HAI,T2,2026-11-21T06:02:05.389000+00:00,step_generated,step_5,2,389.41,Modular artifact patch generated
+P11,HAI,T2,2026-11-21T06:01:10+00:00,override_triggered,step_2,2,0.00,User edited step parameters
+P11,HAI,T2,2026-11-21T06:01:15+00:00,autonomy_mode,step_2,2,0.00,Adaptive autonomy triggered
+P11,HAI,T2,2026-11-21T06:02:32.594618+00:00,task_complete,,4,152594.62,Task completed in 152.6s
+P11,Baseline,T3,2026-11-21T06:45:00+00:00,task_start,,0,0.00,Task T3 started in Baseline condition
+P11,Baseline,T3,2026-11-21T06:46:20+00:00,prompt_sent,,0,0.00,Turn 1 user prompt
+P11,Baseline,T3,2026-11-21T06:46:20.416000+00:00,response_received,,0,416.14,Turn 1 response received
+P11,Baseline,T3,2026-11-21T06:47:40+00:00,prompt_sent,,0,0.00,Turn 2 user prompt
+P11,Baseline,T3,2026-11-21T06:47:40.436000+00:00,response_received,,0,436.74,Turn 2 response received
+P11,Baseline,T3,2026-11-21T06:49:00+00:00,prompt_sent,,0,0.00,Turn 3 user prompt
+P11,Baseline,T3,2026-11-21T06:49:00.400000+00:00,response_received,,0,400.21,Turn 3 response received
+P11,Baseline,T3,2026-11-21T06:50:55.877398+00:00,task_complete,,0,355877.40,Baseline task completed in 355.9s
+P12,Baseline,T3,2026-11-21T08:00:00+00:00,task_start,,0,0.00,Task T3 started in Baseline condition
+P12,Baseline,T3,2026-11-21T08:01:20+00:00,prompt_sent,,0,0.00,Turn 1 user prompt
+P12,Baseline,T3,2026-11-21T08:01:20.427000+00:00,response_received,,0,427.59,Turn 1 response received
+P12,Baseline,T3,2026-11-21T08:02:40+00:00,prompt_sent,,0,0.00,Turn 2 user prompt
+P12,Baseline,T3,2026-11-21T08:02:40.393000+00:00,response_received,,0,393.63,Turn 2 response received
+P12,Baseline,T3,2026-11-21T08:04:00+00:00,prompt_sent,,0,0.00,Turn 3 user prompt
+P12,Baseline,T3,2026-11-21T08:04:00.412000+00:00,response_received,,0,412.91,Turn 3 response received
+P12,Baseline,T3,2026-11-21T08:05:21.103036+00:00,task_complete,,0,321103.04,Baseline task completed in 321.1s
+P12,HAI,T1,2026-11-21T08:45:00+00:00,task_start,,0,0.00,Task T1 started in HAI condition
+P12,HAI,T1,2026-11-21T08:45:25+00:00,step_start,step_1,0,0.00,Step step_1 initiated
+P12,HAI,T1,2026-11-21T08:45:25.394000+00:00,step_generated,step_1,0,394.78,Modular artifact patch generated
+P12,HAI,T1,2026-11-21T08:45:50+00:00,step_start,step_2,1,0.00,Step step_2 initiated
+P12,HAI,T1,2026-11-21T08:45:50.386000+00:00,step_generated,step_2,1,386.31,Modular artifact patch generated
+P12,HAI,T1,2026-11-21T08:46:15+00:00,step_start,step_3,1,0.00,Step step_3 initiated
+P12,HAI,T1,2026-11-21T08:46:15.413000+00:00,step_generated,step_3,1,413.35,Modular artifact patch generated
+P12,HAI,T1,2026-11-21T08:46:40+00:00,step_start,step_4,2,0.00,Step step_4 initiated
+P12,HAI,T1,2026-11-21T08:46:40.408000+00:00,step_generated,step_4,2,408.14,Modular artifact patch generated
+P12,HAI,T1,2026-11-21T08:47:05+00:00,step_start,step_5,2,0.00,Step step_5 initiated
+P12,HAI,T1,2026-11-21T08:47:05.404000+00:00,step_generated,step_5,2,404.47,Modular artifact patch generated
+P12,HAI,T1,2026-11-21T08:46:10+00:00,override_triggered,step_2,2,0.00,User edited step parameters
+P12,HAI,T1,2026-11-21T08:46:15+00:00,autonomy_mode,step_2,2,0.00,Adaptive autonomy triggered
+P12,HAI,T1,2026-11-21T08:48:30.469134+00:00,task_complete,,2,210469.13,Task completed in 210.5s
